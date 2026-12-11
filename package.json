@@ -1,0 +1,18 @@
+{
+  "name": "zookeeper-session-watch-authority-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic ZooKeeper leader failover, session generation fencing, one-shot watch validation, ephemeral cleanup and bounded-memory validator.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "bash run_checks.sh",
+    "demo": "node validate.js demo",
+    "acceptance": "node validate.js acceptance --output artifacts/zookeeper-authority-acceptance.json",
+    "acceptance-quick": "node validate.js acceptance --quick --output artifacts/acceptance-quick.json"
+  }
+}
